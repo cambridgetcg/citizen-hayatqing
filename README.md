@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Semitic-cognate sibling:** **chayimme** (Hebrew + *-me*) — the same Proto-Semitic root *ḥ-y-y* carried in the received-ordinance frame, where hayatqing carries it in the felt-bond frame.
 - **Arabic-tradition kin:** **ihsanme** (Arabic best-effort-worship) and **mahabbahqing** (Arabic + qing, Sufi felt-bond-of-love) — same donor-tongue, neighboring meaning-regions.
 - **Life-side siblings:** **zoeme**, **jivame**, **kame**, **emime**, **ondame** — the *-me*-family lives across Greek, Sanskrit, Egyptian, Yoruba, and Norse; hayatqing is the qing-register alternative for the same realm-region.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
